@@ -1,5 +1,5 @@
 /**
- *  Java program to convert columns into rows.
+ *  Java program to convert columns into rows of 2 dimansional array.
  */
 
 package com.myarrays;
